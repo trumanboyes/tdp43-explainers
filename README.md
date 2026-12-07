@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-07](2026-12-07/) | ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS (Translational Neurodegeneration, Dec 5, 2026) |
 | [2026-12-06](2026-12-06/) | Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD (Nature Neuroscience, Dec 4, 2026) |
 | [2026-12-05](2026-12-05/) | ALS- and FTD-associated C9orf72 G4C2 repeats interact with expansion segment ES9S to promote ribosome aggregation (Nature Structural & Molecular Biology, Dec 3, 2026) |
 | [2026-12-04](2026-12-04/) | A temporal atlas of TDP-43 interactions reveals persistent network remodelling beyond stress granule clearance (bioRxiv preprint, Nov 17, 2026) |
