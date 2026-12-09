@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-09](2026-12-09/) | Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers (Brain, Dec 8, 2026) |
 | [2026-12-08](2026-12-08/) | The Minimal Important Change (MIC) of the Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R): does it display invariance over time and by clinical phenotype? (Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration, Dec 5, 2026) |
 | [2026-12-07](2026-12-07/) | ASO-mediated knockdown of FUS attenuates the degenerative motor phenotype in an adult zebrafish knock-in model of ALS (Translational Neurodegeneration, Dec 5, 2026) |
 | [2026-12-06](2026-12-06/) | Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD (Nature Neuroscience, Dec 4, 2026) |
