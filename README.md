@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-12](2026-12-12/) | A High-Affinity Peptide Nucleic Acid Aptamer Enables Cross-Platform Detection of TDP-43 from Cells to Biofluids (medRxiv preprint, Dec 8, 2026) |
 | [2026-12-11](2026-12-11/) | Uncovering the Biology of Pre-symptomatic ALS: From Compensation to Collapse (medRxiv preprint, Dec 9, 2026) |
 | [2026-12-10](2026-12-10/) | Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis (Nature Neuroscience, Dec 8, 2026) |
 | [2026-12-09](2026-12-09/) | Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers (Brain, Dec 8, 2026) |
