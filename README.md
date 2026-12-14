@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-14](2026-12-14/) | Spatially-resolved molecular profiling reveals region-specific and TDP-43-independent senescence-associated signatures in ALS motor neurons (bioRxiv preprint, Dec 13, 2026) |
 | [2026-12-13](2026-12-13/) | TDP-43 is the main protein pathology underlying the p.Pro563Leu variant in the ARPP21 gene in two Spanish patients with amyotrophic lateral sclerosis (Brain Pathology, Dec 9, 2026) |
 | [2026-12-12](2026-12-12/) | A High-Affinity Peptide Nucleic Acid Aptamer Enables Cross-Platform Detection of TDP-43 from Cells to Biofluids (medRxiv preprint, Dec 8, 2026) |
 | [2026-12-11](2026-12-11/) | Uncovering the Biology of Pre-symptomatic ALS: From Compensation to Collapse (medRxiv preprint, Dec 9, 2026) |
