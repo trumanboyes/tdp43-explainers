@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-17](2026-12-17/) | A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis (Neurology: Clinical Practice, Dec 4, 2026) |
 | [2026-12-16](2026-12-16/) | TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution (Cell Death & Differentiation, Dec 14, 2026) |
 | [2026-12-15](2026-12-15/) | Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with amyotrophic lateral sclerosis (MERIDIAN): a randomised, double-blind, placebo-controlled phase 2 clinical trial (Amyotrophic Lateral Sclerosis and Frontotemporal Degeneration, Dec 14, 2026) |
 | [2026-12-14](2026-12-14/) | Spatially-resolved molecular profiling reveals region-specific and TDP-43-independent senescence-associated signatures in ALS motor neurons (bioRxiv preprint, Dec 13, 2026) |
