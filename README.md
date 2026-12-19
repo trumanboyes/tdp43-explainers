@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-19](2026-12-19/) | APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study (eBioMedicine, Dec 9, 2026) |
 | [2026-12-18](2026-12-18/) | Disruption of the TDP-43/RILP axis impairs autophagic flux and stress granule homeostasis (Cellular and Molecular Life Sciences, online Aug 29, 2026; version of record Dec 16, 2026) |
 | [2026-12-17](2026-12-17/) | A 2-Step Blood Neurofilament Algorithm for Biomarker-Supported Diagnosis of Amyotrophic Lateral Sclerosis (Neurology: Clinical Practice, Dec 4, 2026) |
 | [2026-12-16](2026-12-16/) | TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution (Cell Death & Differentiation, Dec 14, 2026) |
