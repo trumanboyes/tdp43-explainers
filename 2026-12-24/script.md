@@ -1,4 +1,4 @@
-# Script — 2026-12-24
+# Script: How TIA1 lifts the brake on cGAS innate immune signalling in ALS and FTD
 
 **Paper:** ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling (*Nature Cell Biology*, Dec 16, 2026; peer reviewed, open access)  
 **DOI:** https://doi.org/10.1038/s41556-026-02150-0  
