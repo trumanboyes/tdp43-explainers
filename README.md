@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-25](2026-12-25/) | Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration (Nature Communications, Dec 21, 2026) |
 | [2026-12-24](2026-12-24/) | ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling (Nature Cell Biology, Dec 16, 2026) |
 | [2026-12-22](2026-12-22/) | TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing (Nature, Dec 16, 2026) |
 | [2026-12-20](2026-12-20/) | Tear fluid biomarkers for ALS: a cross-biofluid NULISA study (eBioMedicine, Dec 10, 2026) |
