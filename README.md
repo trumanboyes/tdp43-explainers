@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-29](2026-12-29/) | The gut microbiome modulates the progression of amyotrophic lateral sclerosis (Nature Microbiology, Dec 23, 2026) |
 | [2026-12-28](2026-12-28/) | Genotype-phenotype analysis of TARDBP variants (medRxiv preprint, Dec 17, 2026) |
 | [2026-12-27](2026-12-27/) | TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration (bioRxiv preprint, Dec 26, 2026) |
 | [2026-12-26](2026-12-26/) | Intrinsic stabilization of RNP complexes by PTBP1/2 restrains pathological phase transitions and neurodegeneration in ALS (Research Square preprint, Dec 24, 2026) |
