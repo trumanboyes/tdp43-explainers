@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2026-12-31](2026-12-31/) | A multi-tissue genomic resource for amyotrophic lateral sclerosis (Cell, Dec 30, 2026) — https://doi.org/10.1016/j.cell.2026.11.039 |
 | [2026-12-30](2026-12-30/) | Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635 (Clinical and Translational Science, Dec 25, 2026) |
 | [2026-12-29](2026-12-29/) | The gut microbiome modulates the progression of amyotrophic lateral sclerosis (Nature Microbiology, Dec 23, 2026) |
 | [2026-12-28](2026-12-28/) | Genotype-phenotype analysis of TARDBP variants (medRxiv preprint, Dec 17, 2026) |
