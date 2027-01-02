@@ -15,6 +15,7 @@ These are educational summaries, not medical advice. Always read the original pa
 ## Episodes
 | Date | Paper |
 | --- | --- |
+| [2027-01-02](2027-01-02/) | Age-Dependent Nuclear to cytoplasmic Redistribution of RNA-Binding Proteins Links Aging to ALS Pathogenesis (bioRxiv preprint, Dec 26, 2026) — https://doi.org/10.64898/2026.12.25.776744 |
 | [2027-01-01](2027-01-01/) | Reproducible ALS- and FTD-Specific Transcriptomic Changes: A Brain snRNA-seq Meta-Analysis (bioRxiv preprint, Dec 30, 2026) — https://doi.org/10.64898/2026.12.23.776318 |
 | [2026-12-31](2026-12-31/) | A multi-tissue genomic resource for amyotrophic lateral sclerosis (Cell, Dec 30, 2026) — https://doi.org/10.1016/j.cell.2026.11.039 |
 | [2026-12-30](2026-12-30/) | Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635 (Clinical and Translational Science, Dec 25, 2026) |
